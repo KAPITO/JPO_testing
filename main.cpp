@@ -1,8 +1,7 @@
 #include<iostream>
 using namespace std;
 
-int main()
-{
+int main(){
     int x=69;
     int y=69;
     int z=x+y;
